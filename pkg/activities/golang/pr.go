@@ -8,7 +8,7 @@ import (
 
 	github "github.com/google/go-github/v92/github"
 	"go.temporal.io/sdk/activity"
-	"go.uber.org/zap"
+	"go.temporal.io/sdk/log"
 
 	githubactivity "github.com/containifyci/temporal-worker/pkg/activities/github"
 )
@@ -168,10 +168,9 @@ func PRCreate(ctx context.Context, i PRCreateInputs) (PRCreateOutputs, error) {
 	}
 
 	client := githubactivity.NewGitHubClient(githubToken)
-	sugar := zap.NewExample().Sugar()
 
 	// Get the default branch
-	accessor := NewAccessor(client, sugar)
+	accessor := NewAccessor(client, logger)
 	branch, err := accessor.GetDefaultBranch(ctx, i.RepoName, i.Org)
 	if err != nil {
 		return PRCreateOutputs{}, fmt.Errorf("failed to get default branch for %q: %w", i.RepoName, err)
@@ -228,8 +227,7 @@ func PRAddLabels(ctx context.Context, i PRAddLabelsInputs) error {
 	}
 
 	client := githubactivity.NewGitHubClient(githubToken)
-	sugar := zap.NewExample().Sugar()
-	accessor := NewAccessor(client, sugar)
+	accessor := NewAccessor(client, logger)
 
 	// Add labels to the PR (PRs are treated as issues in GitHub API)
 	_, _, err := accessor.IssuesAddLabels(ctx, i.Organization, i.Repository, i.PRNumber, i.Labels)
@@ -272,11 +270,11 @@ func PRComment(ctx context.Context, i PRCommentInputs) (string, error) {
 // We provide a minimal implementation here since we don't depend on go-githubapp's Accessor.
 type Accessor struct {
 	client *github.Client
-	logger *zap.SugaredLogger
+	logger log.Logger
 }
 
 // NewAccessor creates a new Accessor
-func NewAccessor(client *github.Client, logger *zap.SugaredLogger) *Accessor {
+func NewAccessor(client *github.Client, logger log.Logger) *Accessor {
 	return &Accessor{client: client, logger: logger}
 }
 
