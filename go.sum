@@ -2,12 +2,12 @@ github.com/bradleyfalzon/ghinstallation/v2 v2.19.0 h1:KQfD+43pRw9NUJhGycGrFr9vF1
 github.com/bradleyfalzon/ghinstallation/v2 v2.19.0/go.mod h1:fe5ECIhCdEnxwLiBlNTxx9CP455wt42BELnlDVMvaAA=
 github.com/containifyci/dunebot v0.3.20 h1:XfMXJEUlUyK1h5DucS8rbDTM07FQCldlhQxHDwhnzZo=
 github.com/containifyci/dunebot v0.3.20/go.mod h1:ACZLbOcaY9i6O47y/fuyT7MPJQPaLccMV3I4cvueuCw=
-github.com/containifyci/go-self-update v0.3.0 h1:fXul9vXFWUtceqSkAi1NM6LZLcEpNEQkP6wYOQbSLRs=
-github.com/containifyci/go-self-update v0.3.0/go.mod h1:M90ehWURHpSIsoCwvKsNLATNl4fxh9MwnBfZmsh5UHc=
+github.com/containifyci/go-self-update v0.3.1 h1:5z+1W3mQN3OZQpAKXf/rsYIkQsTTc6gvRaNaNSDLcT8=
+github.com/containifyci/go-self-update v0.3.1/go.mod h1:qeyaXoKqa64fHb8yBdyBtl3ODULNJpvnMNKxPr3GT68=
 github.com/containifyci/oauth2-storage v0.2.3 h1:np3JR/l94cnYsBedmawXDgD95D2PspY5X54qdeUE2+0=
 github.com/containifyci/oauth2-storage v0.2.3/go.mod h1:E6PezkIIuFFuOC4mcU4hz5Ph2OPRb9FhaImzsf4o81M=
-github.com/dusted-go/logging v1.3.0 h1:SL/EH1Rp27oJQIte+LjWvWACSnYDTqNx5gZULin0XRY=
-github.com/dusted-go/logging v1.3.0/go.mod h1:s58+s64zE5fxSWWZfp+b8ZV0CHyKHjamITGyuY1wzGg=
+github.com/dusted-go/logging v1.3.1 h1:/HF5+Dq44bUp4+mRjIASHgcgD2n4Kb7obkRdNmspUgw=
+github.com/dusted-go/logging v1.3.1/go.mod h1:GlsRBF55z6w45uLYXH7Wqdk07K2coBG++L+4Hnm/6Y0=
 github.com/facebookgo/clock v0.0.0-20150410010913-600d898af40a h1:yDWHCSQ40h88yih2JAcL6Ls/kVkSE8GFACTGVnMPruw=
 github.com/facebookgo/clock v0.0.0-20150410010913-600d898af40a/go.mod h1:7Ga40egUymuWXxAe151lTNnCv97MddSOVsjpPPkityA=
 github.com/gofri/go-github-ratelimit v1.1.1 h1:5TCOtFf45M2PjSYU17txqbiYBEzjOuK1+OhivbW69W0=
@@ -84,8 +84,8 @@ github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUm
 github.com/yuin/goldmark v1.1.27/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
 github.com/yuin/goldmark v1.2.1/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
 github.com/yuin/goldmark v1.3.5/go.mod h1:mwnBkeHKe2W/ZEtQ+71ViKU8L12m81fl3OWwC1Zlc8k=
-go.temporal.io/api v1.64.5 h1:wQh+1z6Pu+zNtdM3U3tfFlUxBResuzSrFtotu2RjWSc=
-go.temporal.io/api v1.64.5/go.mod h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM=
+go.temporal.io/api v1.64.6 h1:qW76Z34dRqS+MkIRvzLcPl2GcIhNQgaz719SzbYaO94=
+go.temporal.io/api v1.64.6/go.mod h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM=
 go.temporal.io/sdk v1.53.0 h1:Jhlp86xuTHurPGLRH9GPMerezqobdng56lCGl2Yc4ac=
 go.temporal.io/sdk v1.53.0/go.mod h1:H0KRRzQ/L5EZwtVOIsOyqq16Gm/1meYGJhzwBCZ+lkk=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=

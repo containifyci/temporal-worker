@@ -4,14 +4,14 @@ go 1.27.0
 
 require (
 	github.com/containifyci/dunebot v0.3.20
-	github.com/containifyci/go-self-update v0.3.0
-	github.com/dusted-go/logging v1.3.0
+	github.com/containifyci/go-self-update v0.3.1
+	github.com/dusted-go/logging v1.3.1
 	github.com/golang/mock v1.6.0
 	github.com/google/go-github/v92 v92.0.0
 	github.com/gregjones/httpcache v0.0.0-20190611155906-901d90724c79
 	github.com/palantir/go-githubapp v0.50.0
 	github.com/stretchr/testify v1.12.1
-	go.temporal.io/api v1.64.5
+	go.temporal.io/api v1.64.6
 	go.temporal.io/sdk v1.53.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/oauth2 v0.38.0
